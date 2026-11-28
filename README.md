@@ -99,7 +99,7 @@ Currently studying **Data Engineering at Makara UI Academy** (2026).
 - **Insights:** Discount vs review count correlation is significant in 7 of 10 categories, but in different directions (positive in home_kitchen, negative in electronics).
 
 **Tools:** BigQuery · Python (SciPy) · Looker Studio
-**Repository:** [Open repo]((https://github.com/Hadi-create-project/Product-Analyst))
+**Repository:** [Open repo]([https://github.com/Hadi-create-project/Product-Analyst])
 
 <!-- NOTE: figures for project 05 come from a simulated dataset. Re-run the pipeline on the real data and update before publishing. -->
 
