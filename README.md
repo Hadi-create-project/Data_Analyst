@@ -74,7 +74,7 @@ Currently studying **Data Engineering at Makara UI Academy** (2026).
 - **Insights:** Month-to-month contracts in the first 12 months are the red zone (51.4% churn; 70.2% for Fiber optic). Protection add-ons and auto-pay reduce churn.
 
 **Tools:** BigQuery · Python · XGBoost · Power BI
-**Repository:** [Open repo](https://github.com/Hadi-create-project/REPLACE-REPO-NAME-03)
+**Repository:** [Open repo]([https://github.com/Hadi-create-project/REPLACE-REPO-NAME-03](https://github.com/Hadi-create-project/Customer_churn))
 
 ---
 
@@ -87,7 +87,7 @@ Currently studying **Data Engineering at Makara UI Academy** (2026).
 - **Insights:** Responders have higher income, spending, and more recent purchases (all p < 0.001). Campaign 4 performed best.
 
 **Tools:** PostgreSQL · Python · Tableau · Logistic Regression
-**Repository:** [Open repo](https://github.com/Hadi-create-project/REPLACE-REPO-NAME-04)
+**Repository:** [Open repo]([https://github.com/Hadi-create-project/REPLACE-REPO-NAME-04](https://github.com/Hadi-create-project/Marketing-Analyst))
 
 ---
 
@@ -99,7 +99,7 @@ Currently studying **Data Engineering at Makara UI Academy** (2026).
 - **Insights:** Discount vs review count correlation is significant in 7 of 10 categories, but in different directions (positive in home_kitchen, negative in electronics).
 
 **Tools:** BigQuery · Python (SciPy) · Looker Studio
-**Repository:** [Open repo](https://github.com/Hadi-create-project/REPLACE-REPO-NAME-05)
+**Repository:** [Open repo]([https://github.com/Hadi-create-project/REPLACE-REPO-NAME-05](https://github.com/Hadi-create-project/Product-Analyst))
 
 <!-- NOTE: figures for project 05 come from a simulated dataset. Re-run the pipeline on the real data and update before publishing. -->
 
